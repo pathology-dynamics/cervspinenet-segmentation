@@ -4,4 +4,4 @@ __all__ = [
     "metrics",
     "data",
 ]
-__version__ = "0.1.0"
+__version__ = "3.9.2" # Example version - change as needed

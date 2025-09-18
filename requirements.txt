@@ -1,0 +1,20 @@
+# --- Core 
+torch
+torchvision
+
+# --- Model / DL utils ---
+opencv-python
+numpy
+scipy
+pandas
+matplotlib
+Pillow
+tqdm
+
+# --- Metrics / losses / vision ---
+scikit-image
+medpy
+piq
+
+# --- SAM (installed via git) ---
+git+https://github.com/facebookresearch/segment-anything.git

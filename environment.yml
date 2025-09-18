@@ -1,0 +1,23 @@
+name: hybrid-model
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch
+  - torchvision
+  - pytorch-cuda=12.1  # remove this line if your environment is CPU-only
+  - pip:
+      - opencv-python
+      - numpy
+      - scipy
+      - pandas
+      - matplotlib
+      - Pillow
+      - tqdm
+      - scikit-image
+      - medpy
+      - piq
+      - git+https://github.com/facebookresearch/segment-anything.git
