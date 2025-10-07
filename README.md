@@ -3,7 +3,10 @@
 This repository holds the code and data for: _research paper link here_
 
 ### Model Architecture ###   
-The hybrid model's architecture for segmentation of a cervical radiograph is given below:
+The hybrid model's architecture and the pathway for a cervical radiograph and its respective mask for segmentation is given below:
+
+<img width="911" height="445" alt="image" src="https://github.com/user-attachments/assets/05ede079-f89b-4023-b42f-8835c3206441" />
+
 
 ### Model Weights ### 
 Normal Data Trained - [cervspinenet_normaldata_trained_checkpoint](https://gtvault-my.sharepoint.com/:u:/g/personal/jsawant7_gatech_edu/EZ-MitmjukJJtV8tOlfWBa4BJ-d2aGGLThT1uCvTwCJtWA?e=uvx1ph)  
@@ -14,8 +17,28 @@ Augmented Data Trained - [cervspinenet_augmenteddata_trained_checkpoint](https:/
 
 All of the experiments are implemented on pytorch 2.6.0. Install all libraries and dependencies from [requirements.txt](https://github.com/pathology-dynamics/cervspinenet/blob/main/requirements.txt)
 
+### Usage ###
+
+#### 1. Download model paths: ####
+   Download the pre-trained model weights for the cervspinenet model from *Model Weights*. This hybrid model uses a Vision Transformer-based encoder (ViT-b) which is extracted from SAM's segment_anything package in Python. Download the SAM weights from here: [SAM_ViTb](https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth).
+   
+ #### 2. Data Preparation: ####
+   The dataset curated for this study is placed in [data](https://github.com/pathology-dynamics/cervspinenet/tree/main/data). Use the [train](https://github.com/pathology-dynamics/cervspinenet/tree/main/data/train) and [test](https://github.com/pathology-dynamics/cervspinenet/tree/main/data/test) folders that include *images* and their respective *labels* or masks. A random split of 80-20 has been performed on the original dataset and included in the repository.
+
+#### 3. Environment ####
+
+Please set up a Python 3.10 environment before using the "pip install -r requirements.txt" command to install the dependencies.
+
+#### 4. Train/Test or Inference ####
+
+Depending on your use, you can either train the cervspine net on the given curated dataset using [train.py](https://github.com/pathology-dynamics/cervspinenet/blob/main/cervspinenet/train.py) or make the trained model predict masks on cervical radiographs of your choice using [infer.py](https://github.com/pathology-dynamics/cervspinenet/blob/main/cervspinenet/infer.py).
+
+#### 5. Baseline Comparison
+
+The [baselines](https://github.com/pathology-dynamics/cervspinenet/tree/main/baselines) folder contains the fine-tuuning codes for different models implemented in this research for comparison with the cervspinenet model. You can either use these for training/testing and inference on the curated dataset or some other dataset that includes radiographs and their masks.
+
 ### Data Use Statement ###    
-The curated dataset open-sourced using this repo is free to use but the paper published on this repo has to be cited as: 
+The curated dataset open-sourced using this repository is free to use but the paper published on this repo has to be cited as: 
 ### Citation ###    
 
 ### Authors ###
