@@ -1,6 +1,8 @@
 ## CervSpineNet - A Hybrid Segmentation Approach for Extracting Cervical Spinous Processes from Radiographs
 
-This repository holds the code and data for: _research paper link here_
+This repository holds the code and data for: _research paper link here_   
+
+This model uses a lightweight U-Net-style decoder enhanced with residual and SE blocks in conjunction with a SAM ViT-B encoder to perform binary segmentation of cervical spinous process structures.  To balance overlap, boundaries, and structure, it is trained end-to-end using AdamW (differential LRs) and a composite loss—Dice, Focal Tversky, Hausdorff (DT), and SSIM.  A thorough understanding of segmentation quality is provided by the evaluation, which includes Dice, IoU, Precision/Recall/F1, SSIM, HD95, and Volumetric Similarity.
 
 ### Model Architecture ###   
 The hybrid model's architecture and the pathway for a cervical radiograph and its respective mask for segmentation is given below:
