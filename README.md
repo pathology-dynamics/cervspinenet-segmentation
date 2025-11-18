@@ -1,4 +1,8 @@
-## CervSpineNet - A Hybrid Segmentation Approach for Extracting Cervical Spinous Processes from Radiographs
+# CervSpineNet #
+
+<img width="890" height="524" alt="image" src="https://github.com/user-attachments/assets/34ac640f-9923-447f-95ce-8cd86ab59d13" />
+
+## A Hybrid Segmentation Approach for Extracting Cervical Spinous Processes from Radiographs ##       
 
 This repository holds the code and data for: _research paper link here_   
 
