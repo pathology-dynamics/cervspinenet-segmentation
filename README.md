@@ -1,6 +1,6 @@
 # CervSpineNet #
 
-<img width="890" height="524" alt="image" src="https://github.com/user-attachments/assets/34ac640f-9923-447f-95ce-8cd86ab59d13" />
+<img width="900" height="900" alt="image" src="https://github.com/user-attachments/assets/44949d07-9a85-4d95-8e3e-247bb7f01ffb" />
 
 ## A Hybrid Segmentation Approach for Extracting Cervical Spinous Processes from Radiographs ##       
 
