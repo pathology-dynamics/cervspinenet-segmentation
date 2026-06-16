@@ -44,8 +44,8 @@ Depending on your use, you can either train the cervspine net on the given curat
 The [baselines](https://github.com/pathology-dynamics/cervspinenet/tree/main/baselines) folder contains the fine-tuuning codes for different models implemented in this research for comparison with the cervspinenet model. You can either use these for training/testing and inference on the curated dataset or some other dataset that includes radiographs and their masks.
 
 ### Data Use Statement ###    
-The curated dataset open-sourced using this repository is free to use but the paper published on this repo has to be cited as: 
+The curated dataset open-sourced using this repository is free to use but the paper published on this repo has to be cited as mentioned in the **Citation** section below.  
+
 ### Citation ###    
 
-### Authors ###
-
+Sawant JS, Moukheiber L, Nair A, Mahajan A, Byun J, Pichaimani I, Yoon ST, Martin CT and Mitchell CS (2026) CervSpineNet: a hybrid deep learning-based approach for the segmentation of cervical spinous processes. Front. Bioeng. Biotechnol. 13:1733689. doi: 10.3389/fbioe.2025.1733689
