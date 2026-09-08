@@ -4,14 +4,15 @@
 
 ## A Hybrid Segmentation Approach for Extracting Cervical Spinous Processes from Radiographs ##       
 
-This repository holds the code and data for: _research paper link here_   
+This repository holds the code and data for: https://doi.org/10.3389/fbioe.2025.1733689  
 
 This model uses a lightweight U-Net-style decoder enhanced with residual and SE blocks in conjunction with a SAM ViT-B encoder to perform binary segmentation of cervical spinous process structures.  To balance overlap, boundaries, and structure, it is trained end-to-end using AdamW (differential LRs) and a composite loss—Dice, Focal Tversky, Hausdorff (DT), and SSIM.  A thorough understanding of segmentation quality is provided by the evaluation, which includes Dice, IoU, Precision/Recall/F1, SSIM, HD95, and Volumetric Similarity.
 
 ### Model Architecture ###   
-The hybrid model's architecture and the pathway for a cervical radiograph and its respective mask for segmentation is given below:
+The Transformer-CNN hybrid's architecture and the pathway for a cervical spine radiograph through the model developed in this approach is given below:
 
-<img width="911" height="445" alt="image" src="https://github.com/user-attachments/assets/05ede079-f89b-4023-b42f-8835c3206441" />
+<img width="1649" height="1093" alt="image" src="https://github.com/user-attachments/assets/0bce7d51-b96e-4e6a-b66f-8f4f7db3542b" />
+
 
 
 ### Model Weights ### 
