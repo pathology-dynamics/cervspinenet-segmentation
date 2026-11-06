@@ -47,9 +47,17 @@ Alternatively, run the provided dataset preparation script:
 ```
 python scripts/prepare_data.py
 ```
-The script downloads the required files and organizes the 400 training and 100 testing images, along with their binary masks, into the expected `data/train` and `data/test` directories according to `splits.csv`.
+The script automatically downloads the required files and organizes them into the original 400/100 train/test split under the `data/` directory.
 
-The original CervSpineNet model uses binary segmentation masks for training and evaluation.
+**Requirements:** Python 3.10 or later. No additional packages or environment setup are required for dataset preparation.
+
+If the dataset files have already been downloaded, they can be prepared without redownloading:
+
+```
+python scripts/prepare_data.py --local-files path/to/downloads
+```
+
+The original CervSpineNet experiments use binary segmentation masks for training and evaluation.
 
 #### 3. Environment ####
 
