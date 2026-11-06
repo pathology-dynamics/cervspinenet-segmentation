@@ -31,7 +31,7 @@ Augmented Data Trained - [cervspinenet_augmenteddata_trained_checkpoint](https:/
 
 ### Installation
 
-All of the experiments are implemented on pytorch 2.6.0. Install all libraries and dependencies from [requirements.txt](https://github.com/pathology-dynamics/cervspinenet/blob/main/requirements.txt)
+All of the experiments are implemented on pytorch 2.6.0. Install all libraries and dependencies from [requirements.txt](https://github.com/pathology-dynamics/cervspinenet-segmentation/blob/main/requirements.txt)
 
 ### Usage ###
 
@@ -65,11 +65,11 @@ Please set up a Python 3.10 environment before using the "pip install -r require
 
 #### 4. Train/Test or Inference ####
 
-Depending on your use, you can either train the cervspine net on the given curated dataset using [train.py](https://github.com/pathology-dynamics/cervspinenet/blob/main/cervspinenet/train.py) or make the trained model predict masks on cervical radiographs of your choice using [infer.py](https://github.com/pathology-dynamics/cervspinenet/blob/main/cervspinenet/infer.py).
+Depending on your use, you can either train the cervspine net on the given curated dataset using [train.py](https://github.com/pathology-dynamics/cervspinenet-segmentation/blob/main/cervspinenet/train.py) or make the trained model predict masks on cervical radiographs of your choice using [infer.py](https://github.com/pathology-dynamics/cervspinenet-segmentation/blob/main/cervspinenet/infer.py).
 
 #### 5. Baseline Comparison
 
-The [baselines](https://github.com/pathology-dynamics/cervspinenet/tree/main/baselines) folder contains the fine-tuning codes for different models implemented in this research for comparison with the cervspinenet model. You can either use these for training/testing and inference on the curated dataset or some other dataset that includes radiographs and their masks.
+The [baselines](https://github.com/pathology-dynamics/cervspinenet-segmentation/tree/main/baselines) folder contains the fine-tuning codes for different models implemented in this research for comparison with the cervspinenet model. You can either use these for training/testing and inference on the curated dataset or some other dataset that includes radiographs and their masks.
 
 ### Data Use and Licensing ###    
 The CervSpineNet-CSXA-500 dataset is publicly available on Zenodo under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.

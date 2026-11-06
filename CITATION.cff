@@ -1,0 +1,49 @@
+
+cff-version: 1.2.0
+message: >-
+  If you use CervSpineNet in your research, please cite
+  the original publication below. If you use the
+  annotated dataset, please also cite its Zenodo record.
+
+title: "CervSpineNet"
+type: software
+url: "https://github.com/pathology-dynamics/cervspinenet-segmentation"
+
+authors:
+  - family-names: "Sawant"
+    given-names: "Jay Sunil"
+  - family-names: "Nair"
+    given-names: "Anupama Asokan"
+  - family-names: "Moukheiber"
+    given-names: "Lama"
+  - family-names: "Mitchell"
+    given-names: "Cassie S."
+
+preferred-citation:
+  type: article
+  title: >-
+    CervSpineNet: a hybrid deep learning-based approach
+    for the segmentation of cervical spinous processes
+  authors:
+    - family-names: "Sawant"
+      given-names: "Jay Sunil"
+    - family-names: "Moukheiber"
+      given-names: "Lama"
+    - family-names: "Nair"
+      given-names: "Anupama"
+    - family-names: "Mahajan"
+      given-names: "Anubha"
+    - family-names: "Byun"
+      given-names: "Jaehui"
+    - family-names: "Pichaimani"
+      given-names: "Ishwarya"
+    - family-names: "Yoon"
+      given-names: "S. Tim"
+    - family-names: "Martin"
+      given-names: "Christopher T."
+    - family-names: "Mitchell"
+      given-names: "Cassie S."
+  journal: "Frontiers in Bioengineering and Biotechnology"
+  volume: 13
+  year: 2026
+  doi: "10.3389/fbioe.2025.1733689"
